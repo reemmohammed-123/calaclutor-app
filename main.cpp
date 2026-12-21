@@ -25,7 +25,7 @@ string mohammed(string name)
 int main()
 {
     std::cout<<"تطبيق الالة الحاسبة"<<std::endl;
-    std::cout<<"2+3 = " <<add(2,3)<< std::endl;
+    std::cout<<"2+3 = " <<add(5,3)<< std::endl;
     std::cout<<"5-2 = " <<sub(5,2)<< std::endl;
    std::cout<<"4+2 = " <<Add(4,2)<< std::endl;
     return 0;
